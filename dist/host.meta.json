@@ -1,12 +1,12 @@
 {
   "sdkMajor": 0,
-  "sdkVersion": "0.6.157",
+  "sdkVersion": "0.6.216",
   "artifactFormatVersion": 1,
   "pluginId": "droid",
   "pluginVersion": "0.4.0",
   "builtWith": {
-    "bbVersion": "0.50.1",
-    "pluginSdkVersion": "0.6.157"
+    "bbVersion": "0.51.0",
+    "pluginSdkVersion": "0.6.216"
   },
-  "artifactDigest": "010e81bf338efda13a759fad46fc66e53cfa86066fb27ce650f187e58d44634f"
+  "artifactDigest": "9808fefa0f938baf4a6a8d2ee284321f4a0845f273250bde6c0d5f98f538274b"
 }
