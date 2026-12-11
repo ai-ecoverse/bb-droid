@@ -190,3 +190,11 @@ npm test
 
 The plugin requires bb 0.48.1+ and plugin SDK 0.6.104+, the versions used to
 verify host workers and usage-source discovery. Licensed under MIT.
+
+## More bb plugins from ai-ecoverse
+
+- [bb-unfurl](https://github.com/ai-ecoverse/bb-unfurl) turns links in chat into rich previews (OpenGraph, Twitter Card, oEmbed), with Merge/Close quick actions on pull request cards.
+- [bb-preservere](https://github.com/ai-ecoverse/bb-preservere) switches a thread to the next model in your preference chain when a content filter stops it.
+- [bb-boat](https://github.com/ai-ecoverse/bb-boat) runs bb threads on boat.dev sandboxes (a machine provider).
+- [bb-auggie](https://github.com/ai-ecoverse/bb-auggie) adds Augment Code's Auggie CLI as a coding-agent provider.
+- [bb-gh-copilot](https://github.com/ai-ecoverse/bb-gh-copilot) adds GitHub Copilot CLI as a coding-agent provider.
