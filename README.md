@@ -1,5 +1,7 @@
 # bb-droid
 
+![A robot arm puts the lid on a smiling paper machine on a conveyor belt](https://raw.githubusercontent.com/ai-ecoverse/bb-droid/main/docs/hero.webp)
+
 Adds Factory Droid to [bb](https://getbb.app) as an ACP coding-agent provider.
 
 After installation, **Factory Droid** appears in bb as provider **`acp-droid`**.
